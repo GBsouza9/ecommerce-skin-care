@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PRODUTOS | Glow Me Skincare</title>
+
+    <!-- Fontes do Google -Cal Sans, Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cal+Sans&display=swap" rel="stylesheet" />
+
+    <!-- Icones -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- CSS e JS externo -->
+    <link rel="stylesheet" href="../css/produtos.css">
+    <script src="../js/produtos.js" defer></script>
+    <script src="../js/usuario.js" defer></script>
+
+
+</head>
+
+<body>
+    <!--HEADER-->
+    <header class="header">
+        <div class="navbar">
+            <!--MENU PRINCIPAL-->
+            <nav class="menu">
+                <ul>
+                    <li><a href="../html/index.html"> Home</a></li>
+                    <li><a href="../html/produtos.html"> Produtos</a></li>
+                    <li><a href="index.html#sobre">Sobre</a></li>
+                </ul>
+            </nav>
+            <!--LOGO-->
+            <div class="logo-container">
+                <a href="../html/index.html" class="logo" aria-label="Página inicial">
+                    <span class="logo-text">GLOW ME</span>
+                    <span class="slogan">SKINCARE</span>
+                </a>
+            </div>
+            <!--MENU ICONES -->
+            <div class="navbar-icones">
+                <a href="../html/login.html" id="usuarioLink">
+                    <span class="material-icons-outlined">person_outline</span>
+                    <span id="nomeUsuario"></span>
+                </a>
+
+                <a href="#" id="botaoSair">| Sair</a>
+                <a href="../html/carrinho.html" title="Carrinho">
+                    <span class="material-icons-outlined">shopping_cart</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRODUTOS -->
+    <section class="produtos-destaque">
+        <div class="container-principal">
+
+            <h2>Produtos</h2>
+            <!-- FILTRO -->
+            <article class="filtros">
+                <button class="filtro-btn" data-categoria="tudo">Tudo</button>
+                <button class="filtro-btn" data-categoria="hidratantes e cremes faciais">Hidratantes e Cremes
+                    Faciais</button>
+                <button class="filtro-btn" data-categoria="limpeza e tônicos faciais">Limpeza e Tônicos Faciais</button>
+                <button class="filtro-btn" data-categoria="protetor solar">Protetor Solar</button>
+                <button class="filtro-btn" data-categoria="seruns faciais">Séruns Faciais</button>
+            </article>
+
+            <!-- CARDS - PRODUTOS -->
+            <div class="produtos-grid">
+
+                <!-- SERUNS FACIAIS-->
+                <!-- 1- ADCOS Derma Complex Vitamina C 20% -->
+                <article class="produto" data-categoria="seruns faciais">
+                    <img src="../assets/imagens/adcosVitamina.webp" alt="ADCOS Vitamina C 20%">
+                    <h3>ADCOS Vitamina C 20%</h3>
+                    <p>Sérum antioxidante anti-idade com vitamina C pura e estabilizada.</p>
+                    <p><strong>R$ 199,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="ADCOS Vitamina C 20%" data-preco="199.90"
+                            data-img="adcosVitamina.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="ADCOS Vitamina C 20%" data-preco="199.90"
+                            data-img="adcosVitamina.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 2- Skinceuticals CE Ferulic -->
+                <article class="produto" data-categoria="seruns faciais">
+                    <img src="../assets/imagens/skinceutics.jpg" alt="Skinceuticals CE Ferulic">
+                    <h3>SkinCeuticals CE Ferulic</h3>
+                    <p>Antioxidante com 15% de Vitamina C pura para luminosidade e firmeza.</p>
+                    <p><strong>R$ 409,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Skinceuticals CE Ferulic" data-preco="409.90"
+                            data-img="skinceuticals.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Skinceuticals CE Ferulic"
+                            data-preco="409.90" data-img="skinceuticals.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 3- L'Oréal Paris Revitalift Hialurônico -->
+                <article class="produto" data-categoria="seruns faciais">
+                    <img src="../assets/imagens/revitalift.webp" alt="Revitalift Hialurônico">
+                    <h3>Revitalift Hialurônico - L'Oréal Paris</h3>
+                    <p>Sérum Preenchedor Facial Anti-idade.</p>
+                    <p><strong>R$ 92,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Revitalift Hialurônico" data-preco="92.90"
+                            data-img="revitalift.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Revitalift Hialurônico"
+                            data-preco="92.90" data-img="revitalift.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 4- Vichy Sérum Normaderm Double Correction Antioleosidade e Antiacne -->
+                <article class="produto" data-categoria="seruns faciais">
+                    <img src="../assets/imagens/doubleCorrection.jpg"
+                        alt="Vichy Sérum Normaderm Double Correction Antioleosidade e Antiacne">
+                    <h3>Vichy Sérum Normaderm Double Correction Antioleosidade e Antiacne</h3>
+                    <p>Auxilia na redução da oleosidade e marcas de acne durante os picos hormonais.</p>
+                    <p><strong>R$ 254,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar"
+                            data-nome="Vichy Sérum Normaderm Double Correction Antioleosidade e Antiacne"
+                            data-preco="254.90" data-img="doubleCorrection.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="Vichy Sérum Normaderm Double Correction Antioleosidade e Antiacne"
+                            data-preco="254.90" data-img="doubleCorrection.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 5- Avène Sérum Facial Antioxidante A-Oxitive Vitamina C -->
+                <article class="produto" data-categoria="seruns faciais">
+                    <img src="../assets/imagens/a-oxitive.jpg"
+                        alt="Avène Sérum Facial Antioxidante A-Oxitive Vitamina C">
+                    <h3>Avène Sérum Facial Antioxidante A-Oxitive Vitamina C</h3>
+                    <p>Antioxidante, suavizante, efeito preenchedor.</p>
+                    <p><strong>R$ 119,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar"
+                            data-nome="Avène Sérum Facial Antioxidante A-Oxitive Vitamina C" data-preco="119.90"
+                            data-img="a-oxitive.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="Avène Sérum Facial Antioxidante A-Oxitive Vitamina C" data-preco="119.90"
+                            data-img="a-oxitive.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+
+
+                <!-- HIDRATANTES E CREMES FACIAIS-->
+                <!-- 6- RoC Retinol Correxion -->
+                <article class="produto" data-categoria="hidratantes e cremes faciais">
+                    <img src="../assets/imagens/roc.jpg" alt="RoC Retinol Correxion">
+                    <h3>RoC Retinol Correxion</h3>
+                    <p>Creme noturno anti-idade com retinol.</p>
+                    <p><strong>R$ 249,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="RoC Retinol Correxion" data-preco="249.90"
+                            data-img="roc.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="RoC Retinol Correxion"
+                            data-preco="249.90" data-img="roc.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 7- Neutrogena Hydro Boost -->
+                <article class="produto" data-categoria="hidratantes e cremes faciais">
+                    <img src="../assets/imagens/hydroboost.webp" alt="Neutrogena Hydro Boost">
+                    <h3>Neutrogena Hydro Boost</h3>
+                    <p>Gel creme hidratante com ácido hialurônico para pele oleosa.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Neutrogena Hydro Boost" data-preco="89.90"
+                            data-img="hydroboost.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Neutrogena Hydro Boost"
+                            data-preco="89.90" data-img="hydroboost.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 8- La Roche-Posay Cicaplast Baume B5+ -->
+                <article class="produto" data-categoria="hidratantes e cremes faciais">
+                    <img src="../assets/imagens/b5+.jpg" alt="La Roche-Posay Cicaplast Baume B5+">
+                    <h3>La Roche-Posay Cicaplast Baume B5+</h3>
+                    <p>Hidratante reparador para peles sensíveis.</p>
+                    <p><strong>R$ 149,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="La Roche-Posay Cicaplast Baume B5+"
+                            data-preco="149.90" data-img="b5+.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="La Roche-Posay Cicaplast Baume B5+"
+                            data-preco="149.90" data-img="b5+.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 9-  CeraVe Loção Hidratante -->
+                <article class="produto" data-categoria="hidratantes e cremes faciais">
+                    <img src="../assets/imagens/cerave.jpeg" alt="CeraVe Loção Hidratante">
+                    <h3>CeraVe Loção Hidratante</h3>
+                    <p>Hidratação para pele seca a extra seca com ceramidas essenciais.</p>
+                    <p><strong>R$ 59,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="CeraVe Loção Hidratante" data-preco="59.90"
+                            data-img="cerave.jpeg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="CeraVe Loção Hidratante"
+                            data-preco="59.90" data-img="cerave.jpeg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 10- Vichy Minéral 89 -->
+                <article class="produto" data-categoria="hidratantes e cremes faciais">
+                    <img src="../assets/imagens/vichy.jpg" alt="Vichy Minéral 89">
+                    <h3>Vichy Minéral 89</h3>
+                    <p>Fortalecedor diário com ácido hialurônico e água termal vulcânica.</p>
+                    <p><strong>R$ 139,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Vichy Minéral 89" data-preco="139.90"
+                            data-img="vichy.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Vichy Minéral 89" data-preco="139.90"
+                            data-img="vichy.jpg"><span class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+
+
+                <!-- PROTETOR SOLAR -->
+                <!-- 11- Cerave Protetor Solar Hidratante Facial FPS 50 -->
+                <article class="produto" data-categoria="protetor solar">
+                    <img src="../assets/imagens/ceraveProtetor.webp"
+                        alt="Cerave Protetor Solar Hidratante Facial FPS 50">
+                    <h3>Cerave Protetor Solar Hidratante Facial FPS 50</h3>
+                    <p>Proteção solar de amplo espectro com hidratação profunda.</p>
+                    <p><strong>R$ 105,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Cerave Protetor Solar Hidratante Facial FPS 50"
+                            data-preco="105.90" data-img="ceraveProtetor.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="Cerave Protetor Solar Hidratante Facial FPS 50" data-preco="105.90"
+                            data-img="ceraveProtetor.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 12- ADCOS Protetor Solar Stick Ultraleve FPS 50 -->
+                <article class="produto" data-categoria="protetor solar">
+                    <img src="../assets/imagens/adcosStick.webp" alt="ADCOS Protetor Solar Stick Ultraleve FPS 50">
+                    <h3>ADCOS Protetor Solar Stick Ultraleve FPS 50</h3>
+                    <p>Promove ação seborreguladora, reduz a aparência dos poros.</p>
+                    <p><strong>R$ 175,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="ADCOS Protetor Solar Stick Ultraleve FPS 50"
+                            data-preco="175.90" data-img="adcosStick.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="ADCOS Protetor Solar Stick Ultraleve FPS 50" data-preco="175.90"
+                            data-img="adcosStick.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 13- Avène Mat Perfect Tri-Defense -->
+                <article class="produto" data-categoria="protetor solar">
+                    <img src="../assets/imagens/matperfect.webp" alt="Avène Mat Perfect Tri-Defense">
+                    <h3>Avène Mat Perfect Tri-Defense</h3>
+                    <p>Protetor Solar Facial Ultra Fluido FPS 50.</p>
+                    <p><strong>R$ 79,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Avène Mat Perfect Tri-Defense" data-preco="79.90"
+                            data-img="matperfect.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Avène Mat Perfect Tri-Defense"
+                            data-preco="79.90" data-img="matperfect.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 14- Neutrogena Sun Fresh Protetor Solar Corporal FPS 90 -->
+                <article class="produto" data-categoria="protetor solar">
+                    <img src="../assets/imagens/sunfresh.jpg" alt="Neutrogena Sun Fresh Protetor Solar Corporal FPS 90">
+                    <h3>Neutrogena Sun Fresh Protetor Solar Corporal FPS 90</h3>
+                    <p>Protege contra raios UVA, UVB e luz visível.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar"
+                            data-nome="Neutrogena Sun Fresh Protetor Solar Corporal FPS 90" data-preco="89.90"
+                            data-img="sunfresh.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="Neutrogena Sun Fresh Protetor Solar Corporal FPS 90" data-preco="89.90"
+                            data-img="sunfresh.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 15- SkinCeuticals Protetor Solar UV Oil Defense FPS 80 -->
+                <article class="produto" data-categoria="protetor solar">
+                    <img src="../assets/imagens/uvOilDefense.webp"
+                        alt="SkinCeuticals Protetor Solar UV Oil Defense FPS 80">
+                    <h3>SkinCeuticals Protetor Solar UV Oil Defense FPS 80</h3>
+                    <p>Efeito prolongado com toque leve e sem manchas indesejadas.</p>
+                    <p><strong>R$ 185,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="SkinCeuticals Protetor Solar UV Oil Defense FPS 80"
+                            data-preco="185.90" data-img="uvOilDefense.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="SkinCeuticals Protetor Solar UV Oil Defense FPS 80" data-preco="185.90"
+                            data-img="uvOilDefense.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+
+
+
+                <!--LIMPEZA E TONICOS FACIAIS-->
+                <!-- 16- Bioderma Sensibio Micellar cleasing oil -->
+                <article class="produto" data-categoria="limpeza e tônicos faciais">
+                    <img src="../assets/imagens/cleasingOil.jpg" alt="Sensibio Micellar cleasing oil">
+                    <h3>Bioderma Sensibio Micellar cleasing oil</h3>
+                    <p>Óleo micelar demaquilante - demaquila, hidrata e acalma a pele.</p>
+                    <p><strong>R$ 75,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Sensibio Micellar cleasing oil" data-preco="75.90"
+                            data-img="cleasingOil.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Sensibio Micellar cleasing oil"
+                            data-preco="75.90" data-img="cleasingOil.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 17- Bioderma Sensibio H2O -->
+                <article class="produto" data-categoria="limpeza e tônicos faciais">
+                    <img src="../assets/imagens/bioderma.jpg" alt="Bioderma Sensibio H2O">
+                    <h3>Bioderma Sensibio H2O</h3>
+                    <p>Água micelar dermatológica para limpeza de peles sensíveis.</p>
+                    <p><strong>R$ 179,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="Bioderma Sensibio H2O" data-preco="179.90"
+                            data-img="bioderma.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="Bioderma Sensibio H2O"
+                            data-preco="179.90" data-img="bioderma.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 18-  La Roche-Posay Effaclar Gel-->
+                <article class="produto" data-categoria="limpeza e tônicos faciais">
+                    <img src="../assets/imagens/effaclar.jpg" alt="La Roche-Posay Effaclar Gel">
+                    <h3>La Roche-Posay Effaclar Gel</h3>
+                    <p>Gel de limpeza profunda para peles oleosas e acneicas.</p>
+                    <p><strong>R$ 69,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="La Roche-Posay Effaclar Gel" data-preco="69.90"
+                            data-img="effaclar.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="La Roche-Posay Effaclar Gel"
+                            data-preco="69.90" data-img="effaclar.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 19- Água Micelar Bifásica L'Oréal Paris Solução de Limpeza 5 em 1  -->
+                <article class="produto" data-categoria="limpeza e tônicos faciais">
+                    <img src="../assets/imagens/micelarBifasica.webp" alt="L'Oréal Paris Água Micelar Bifásica">
+                    <h3>L'Oréal Paris Água Micelar Bifásica</h3>
+                    <p>Solução de Limpeza 5 em 1 200ml.</p>
+                    <p><strong>R$ 32,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="L'Oréal Paris Água Micelar Bifásica"
+                            data-preco="32.90" data-img="micelarBifasica.webp">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho" data-nome="L'Oréal Paris Água Micelar Bifásica"
+                            data-preco="32.90" data-img="micelarBifasica.webp"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+
+                <!-- 20- Gel de Limpeza RoC Multi Correxion -->
+                <article class="produto" data-categoria="limpeza e tônicos faciais">
+                    <img src="../assets/imagens/rocMultiCorrexion.jpg"
+                        alt="RoC Gel de Limpeza Multi Correxion Revive + Glow">
+                    <h3>RoC Gel de Limpeza Multi Correxion Revive + Glow</h3>
+                    <p>Limpa profundamente, renova e extrai impurezas.</p>
+                    <p><strong>R$ 265,90</strong></p>
+                    <div class="container-botoes">
+                        <button class="botao btn-comprar" data-nome="RoC Gel de Limpeza Multi Correxion Revive + Glow"
+                            data-preco="265.90" data-img="rocMultiCorrexion.jpg">Comprar</button>
+                        <button class="botao btn-adicionarCarrinho"
+                            data-nome="RoC Gel de Limpeza Multi Correxion Revive + Glow" data-preco="265.90"
+                            data-img="rocMultiCorrexion.jpg"><span
+                                class="material-icons">add_shopping_cart</span>Adicionar</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!--RODAPE-->
+    <footer class="footer">
+        <div class="footer-container">
+            <nav class="footer-links">
+                <a href="../html/index.html">Home</a>
+                <a href="../html/produtos.html">Produtos</a>
+                <a href="#sobre"> Sobre</a>
+            </nav>
+        </div>
+        <div class="footer-copy">
+            &copy; 2025 Glow Me - Skincare. Todos os direitos reservados.
+        </div>
+        </div>
+    </footer>
+</body>
+
+</html>

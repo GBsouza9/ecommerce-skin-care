@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> HOME | Glow Me Skincare</title>
+
+    <!-- Fontes do Google -Cal Sans, Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cal+Sans&display=swap" rel="stylesheet" />
+
+    <!-- Icones -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+
+    <!-- CSS e JS externo -->
+    <link rel="stylesheet" href="../css/index.css">
+    <script src="../js/index.js" defer></script>
+    <script src="../js/usuario.js" defer></script>
+
+</head>
+
+<body>
+    <!--HEADER-->
+    <header class="header">
+        <div class="navbar">
+            <!--MENU PRINCIPAL-->
+            <nav class="menu">
+                <ul>
+                    <li><a href="../html/index.html"> Home</a></li>
+                    <li><a href="../html/produtos.html"> Produtos</a></li>
+                    <li><a href="#sobre"> Sobre</a></li>
+                </ul>
+            </nav>
+            <!--LOGO-->
+            <div class="logo-container">
+                <a href="../html/index.html" class="logo" aria-label="Página inicial">
+                    <span class="logo-text">GLOW ME</span>
+                    <span class="slogan">SKINCARE</span>
+                </a>
+            </div>
+            <!--MENU ICONES -->
+            <div class="navbar-icones">
+                <a href="../html/login.html" id="usuarioLink">
+                    <span class="material-icons-outlined">person_outline</span>
+                    <span id="nomeUsuario"></span>
+                </a>
+
+                <a href="#" id="botaoSair">|  Sair</a>
+                <a href="../html/carrinho.html" title="Carrinho">
+                    <span class="material-icons-outlined">shopping_cart</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!--BANNER-->
+    <section class="banner">
+        <div class="banner-content">
+            <h1>Cuidado com a Pele em Primeiro Lugar </h1>
+            <p>Descubra uma rotina de beleza com os melhores produtos do mercado.</p>
+            <a href="../html/produtos.html" class="btn-primary">Ver Produtos</a>
+        </div>
+    </section>
+
+    <!--PRDUTOS EM DESTAQUE-->
+    <section class="produtos-destaque">
+        <h2>Produtos em Destaque</h2>
+        <div class="produtos-grid">
+
+            <div class="produto">
+                <img src="../assets/imagens/vichy.jpg" alt="Vichy Mineral 89">
+                <h3>Vichy Mineral 89</h3>
+                <span>Hidratante</span>
+                <p>Fortalece e hidrata a pele</p>
+                <span class="preco">R$ 139,90</span>
+                <button class="btn-comprar" onclick="adicionarCarrinho('Vichy Mineral 89', 139.90)">Comprar</button>
+            </div>
+
+            <div class="produto">
+                <img src="../assets/imagens/effaclar.jpg" alt="La Roche-Posay Effaclar Gel">
+                <h3>La Roche-Posay Effaclar Gel</h3>
+                <span>Gel de Limpeza</span>
+                <p>Gel de limpeza profunda para peles oleosas e acneicas.</p>
+                <span class="preco">R$ 69,90</span>
+                <button class="btn-comprar"
+                    onclick="adicionarCarrinho('La Roche-Posay Effaclar Gel', 69.90)">Comprar</button>
+            </div>
+
+            <div class="produto">
+                <img src="../assets/imagens/adcosStick.webp" alt="ADCOS Protetor Solar Stick Ultraleve FPS 50">
+                <h3>ADCOS Protetor Solar Stick Ultraleve FPS 50</h3>
+                <span>Protetor Solar</span>
+                <p>Promove ação seborreguladora, reduz a aparência dos poros.</p>
+                <span class="preco">R$ 175,90</span>
+                <button class="btn-comprar"
+                    onclick="adicionarCarrinho('ADCOS Protetor Solar Stick Ultraleve FPS 50', 175.90)">Comprar</button>
+            </div>
+
+            <div class="produto">
+                <img src="../assets/imagens/skinceutics.jpg" alt="Skinceuticals CE Ferulic">
+                <h3>SkinCeuticals CE Ferulic</h3>
+                <span>Sérum</span>
+                <p>Efeito prolongado com toque leve e sem manchas indesejadas.</p>
+                <span class="preco">R$ 409,90</span>
+                <button class="btn-comprar"
+                    onclick="adicionarCarrinho('SkinCeuticals CE Ferulic', 409.90)">Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE NOS -->
+    <section class="sobre-nos" id="sobre">
+        <div class="texto-sobre">
+            <h2>Sobre Nós</h2>
+            <p>Somos uma empresa apaixonada por cuidar de você e da sua beleza. Nosso compromisso é oferecer os
+                melhores produtos do mercado, sempre das melhores marcas.</p>
+            <p>Trabalhamos com uma seleção completa que atende todos os perfis de clientes, oferecendo desde opções
+                mais acessíveis, com ótimo custo-benefício, até produtos de alta performance, que se destacam pela
+                qualidade, tecnologia e excelência.</p>
+            <p>Nosso propósito é garantir sua satisfação, oferecendo um atendimento personalizado, com
+                responsabilidade, ética e amor pelo que fazemos.</p>
+        </div>
+        <div class="imagem">
+            <img src="../assets/imagens/sobrenos.png" alt="Textura em forma de coração" />
+        </div>
+    </section>
+
+
+    <!--RODAPE-->
+    <footer class="footer">
+        <div class="footer-container">
+            <nav class="footer-links">
+                <a href="../html/index.html">Home</a>
+                <a href="../html/produtos.html">Produtos</a>
+                <a href="#sobre"> Sobre</a>
+            </nav>
+        </div>
+        <div class="footer-copy">
+            &copy; 2025 Glow Me - Skincare. Todos os direitos reservados.
+        </div>
+    </footer>
+
+</body>
+
+</html>

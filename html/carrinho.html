@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> CARRINHO | Glow Me Skincare</title>
+
+  <!-- Fontes do Google -Cal Sans, Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cal+Sans&display=swap" rel="stylesheet" />
+
+  <!-- Icones -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+  <!-- CSS e JS externo -->
+  <link rel="stylesheet" href="../css/carrinho.css">
+  <script src="../js/carrinho.js" defer></script>
+  <script src="../js/usuario.js" defer></script>
+
+
+</head>
+
+<body>
+  <!--HEADER-->
+  <header class="header">
+    <div class="navbar">
+      <!--MENU PRINCIPAL-->
+      <nav class="menu">
+        <ul>
+          <li><a href="../html/index.html"> Home</a></li>
+          <li><a href="../html/produtos.html"> Produtos</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+      <!--LOGO-->
+      <div class="logo-container">
+        <a href="../html/index.html" class="logo" aria-label="Página inicial">
+          <span class="logo-text">GLOW ME</span>
+          <span class="slogan">SKINCARE</span>
+        </a>
+      </div>
+      <!--MENU ICONES -->
+      <div class="navbar-icones">
+        <a href="../html/login.html" id="usuarioLink">
+          <span class="material-icons-outlined">person_outline</span>
+          <span id="nomeUsuario"></span>
+        </a>
+
+        <a href="#" id="botaoSair">| Sair</a>
+        <a href="../html/carrinho.html" title="Carrinho">
+          <span class="material-icons-outlined">shopping_cart</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container-principal">
+    <section class="carrinho-container">
+      <h1> Carrinho de Compras</h1>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 600px;">Produto</th>
+            <th style="width: 85px; text-align: center;">Qtd</th>
+            <th style="width: 108px; text-align: center;">Preço</th>
+            <th style="width: 130px; text-align: center;">Total</th>
+            <th style="width: 50px; text-align: center;"></th>
+          </tr>
+        </thead>
+        <tbody id="carrinho-body">
+          <tr id="vazio">
+            <td colspan="5" class="mensagem-vazio">
+              Seu carrinho está vazio
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- RESUMO -->
+    <aside class="resumo-container">
+      <h2>Resumo da Compra</h2>
+      <div class="resumo-valores">
+        <p><strong>Subtotal:</strong> <span id="subtotal">R$0,00</span></p>
+        <p><strong>Desconto:</strong> <span id="desconto">R$0,00</span></p>
+      </div>
+      <hr />
+      <div class="resumo-valores">
+        <p><strong>Total:</strong> <span id="total">R$0,00</span></p>
+      </div>
+
+      <button class="botao-finalizar" disabled>Finalizar Compra</button>
+    </aside>
+  </div>
+
+  <!-- MENSAGEM COMPRA FINALIZADA -->
+  <div id="mensagem-final">
+    <h2> Compra finalizada com sucesso! ✅</h2>
+  </div>
+
+  <!-- RELATÓRIO -->
+  <div style="text-align: center;">
+    <button class="botao-relatorio" onclick="mostrarRelatorio();toggleRelatorio()">
+      Ver Relatório do localStorage
+    </button>
+    <pre id="relatorio"></pre>
+  </div>
+
+  <!--RODAPE-->
+  <footer class="footer">
+    &copy; 2025 Glow Me - Skincare. Todos os direitos reservados.
+  </footer>
+
+
+</body>
+
+</html>

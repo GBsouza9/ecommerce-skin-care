@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> LOGIN | Glow Me Skincare</title>
+
+  <!-- Fontes do Google -Cal Sans, Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cal+Sans&display=swap" rel="stylesheet" />
+
+  <!-- Icones -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+  <!-- CSS e JS externo -->
+  <link rel="stylesheet" href="../css/login.css">
+  <script src="../js/login.js" defer></script>
+
+</head>
+
+<body>
+  <!--HEADER-->
+  <header class="header">
+    <div class="navbar">
+      <!-- MENU ÍCONES -->
+      <div class="navbar-icones">
+        <a href="../html/index.html" title="Home">
+          <span class="material-symbols-outlined">home</span>
+        </a>
+      </div>
+
+      <!--LOGO-->
+      <div class="logo-container">
+        <a href="../html/index.html" class="logo" aria-label="Página inicial">
+          <span class="logo-text">GLOW ME</span>
+          <span class="slogan">SKINCARE</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container-geral">
+    <!-- Lado da imagem -->
+    <div class="left-side">
+      <div class="text">
+        <h2>Bem-vinda à Glow Me</h2>
+        <p>O cuidado que sua pele merece.<br>Skincare de verdade, pensado pra você!</p>
+      </div>
+    </div>
+
+    <!-- Lado do formulário -->
+    <div class="right-side">
+
+      <div class="login-container">
+        <h2>Login</h2>
+
+        <div class="input-group">
+          <span class="material-icons-outlined">mail</span>
+          <input type="email" id="email" placeholder="E-mail" required>
+        </div>
+
+        <div class="input-group">
+          <span class="material-icons-outlined">lock</span>
+          <input type="password" id="senha" placeholder="Senha" required>
+        </div>
+
+        <button onclick="login()">Entrar</button>
+
+        <div class="login-link">
+          Não tem uma conta? <a href="../html/cadastro.html">Cadastre-se aqui</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,360 @@
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cal Sans", sans-serif;
+  color: #333;
+  letter-spacing: 1px;
+}
+/*HEADER*/
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: #84c6fb;
+  width: 100%;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* layout principal */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* menu e ícones */
+.menu,
+.navbar-icones {
+  flex: 0.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* menu à esquerda */
+.menu {
+  justify-content: flex-start;
+  margin-top: 40px;
+  margin-left: 100px;
+}
+
+.menu ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  font-family: "Cal Sans", sans-serif;
+  text-decoration: none;
+  color: #004084;
+  font-size: 1rem;
+  padding: 6px 15px;
+  text-transform: uppercase;
+  transition: all 0.5s ease;
+  border-radius: 5px;
+}
+
+.menu a:hover {
+  color: #d6ecfd;
+  padding-bottom: 2px;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.logo {
+  text-decoration: none;
+  text-align: center;
+}
+
+.logo-text {
+  font-family: "Cal Sans", sans-serif;
+  font-size: 1.9rem;
+  color: #004084;
+  text-transform: uppercase;
+  font-weight: 400;
+  letter-spacing: 1px;
+  word-spacing: 8px;
+  display: block;
+}
+
+.slogan {
+  font-size: 0.8rem;
+  color: #004084;
+  letter-spacing: 1px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Ícones à direita */
+.navbar-icones {
+  display: flex;
+  gap: 15px;
+  margin-right: 110px;
+  align-items: baseline;
+}
+
+.navbar-icones .material-icons-outlined {
+  font-size: 22px;
+  color: #004084;
+  cursor: pointer;
+  transition: color 0.5s ease;
+  margin-top: 40px;
+}
+
+.navbar-icones .material-icons-outlined:hover {
+  color: #d6ecfd;
+}
+
+/* Nome do usuário */
+#nomeUsuario,#botaoSair {
+transform: translateY(-5px);
+}
+
+#usuarioLink,
+#nomeUsuario,
+#botaoSair {
+  display: flex; 
+  align-items: baseline; 
+  gap: 15px; 
+  font-family: "Cal Sans", sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+  padding: 0;
+  border-radius: 5px;
+  color: #004084;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.5s ease;
+  border: none;
+  background: none;
+}
+
+#botaoSair:hover {
+  color: #d6ecfd;
+  text-decoration: none;
+}
+
+/* PRODUTOS EM DESTAQUE */
+.produtos-destaque {
+  margin: 0 auto;
+  margin-top: 110px;
+  padding: 40px 120px;
+  text-align: center;
+  background-color: #cde6fa;
+}
+.produtos-destaque h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #333;
+  text-transform: uppercase;
+}
+
+/* grid dos produtos */
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+  justify-items: center;
+}
+
+/* card de cada produto */
+.produto {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.268);
+  padding: 20px;
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 500px;
+  transition: transform 0.3s;
+}
+.produto:hover {
+  transform: translateY(-5px);
+}
+
+/* imagem do produto */
+.produto img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* título do produto */
+.produto h3 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #333;
+}
+
+/* descrição */
+.produto p {
+  font-size: 0.95rem;
+  color: #888;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* preço */
+.produto p strong {
+  color: #555;
+}
+
+/* botão de comprar */
+.container-botoes {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+.botao {
+    flex: 1; 
+    background-color: #84c6fb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px;
+    min-width: 0; 
+}
+.botao:hover {
+    background-color: #004084;
+    color: white;
+    font-weight: bold;
+}
+
+
+/*FILTRO*/
+.filtros {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.filtro-btn {
+  background-color: #84c6fb;
+  border: none;
+  color: #004084;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-family: "Cal Sans", sans-serif;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.filtro-btn:hover {
+  background-color: #004084;
+  color: white;
+  font-weight: lighter;
+}
+.filtro-btn.ativo {
+  background-color: #004084;
+  color: white;
+  font-weight: lighter;
+}
+
+
+/*FOOTER*/
+.footer {
+  background-color: #004084;
+  color: #d6ecfd;
+  padding: 30px 20px;
+  text-align: center;
+  font-family: "Cal Sans", sans-serif;
+  letter-spacing: 1px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex: 1;
+}
+
+.footer-links a {
+  color: #a0c8f9;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-copy {
+  flex-basis: 100%;
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #a0c8f9;
+}
+
+/*RESPONSIVIDADE*/
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+  .menu {
+    justify-content: center;
+    margin: 10px 0;
+  }
+  .navbar-icones {
+    justify-content: center;
+    margin: 10px 0;
+  }
+  .produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    justify-items: center;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-links,
+  .footer-social-icons {
+    justify-content: center;
+  }
+}
