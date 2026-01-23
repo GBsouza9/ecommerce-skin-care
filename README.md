@@ -85,3 +85,8 @@ Estudante de Análise e Desenvolvimento de Sistemas
 
 - Imagens armazenadas em `assets/imagens/`  
 - Cada página possui CSS e JS próprios para facilitar manutenção
+
+---
+
+  ⭐ *Se este projeto te ajudou, não esqueça de deixar uma estrela!*
+
